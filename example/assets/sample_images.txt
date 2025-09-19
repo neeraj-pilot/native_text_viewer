@@ -1,0 +1,13 @@
+Sample Images for Native Text Viewer Demo
+==========================================
+
+Please add images with text content to this folder for testing Live Text functionality.
+
+Recommended test images:
+1. Receipt with prices and items
+2. Document with paragraphs of text
+3. Screenshot with UI and text
+4. Sign or poster with large text
+5. Handwritten notes (iOS 15+ may support)
+
+The app will use image picker to select images from your photo library or camera.
